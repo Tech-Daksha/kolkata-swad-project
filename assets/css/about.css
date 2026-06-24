@@ -1,0 +1,299 @@
+/* -------------------------------------------------------------
+   KOLKATA SWAD - ABOUT US PAGE STYLESHEET (about.css)
+------------------------------------------------------------- */
+
+/* Split Story Hero */
+.about-hero {
+  display: flex;
+  min-height: 60vh;
+  margin-top: var(--header-height);
+  background-color: var(--cream-bg);
+  align-items: stretch;
+}
+
+.about-hero-img-col {
+  flex: 1;
+  min-height: 350px;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-hero-img-col img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.about-hero-text-col {
+  flex: 1;
+  padding: 4rem 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.2rem;
+  background-color: var(--white);
+  border-left: 5px solid var(--gold-accent);
+}
+
+.about-hero-text-col h2 {
+  font-size: 2.8rem;
+  color: var(--charcoal-dark);
+}
+
+.about-hero-text-col span {
+  font-family: var(--font-accent);
+  color: var(--primary-maroon);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.about-hero-text-col p {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 992px) {
+  .about-hero {
+    flex-direction: column;
+  }
+  .about-hero-img-col {
+    height: 40vh;
+  }
+  .about-hero-text-col {
+    padding: 3rem 1.5rem;
+    border-left: none;
+    border-top: 5px solid var(--gold-accent);
+  }
+}
+
+/* -------------------------------------------------------------
+   Values Section
+------------------------------------------------------------- */
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.value-card {
+  background-color: var(--white);
+  padding: 2.5rem 2rem;
+  border-left: 4px solid var(--gold-accent);
+  border-radius: 0 var(--border-radius) var(--border-radius) 0;
+  box-shadow: 0 4px 15px var(--shadow-color);
+  transition: all 0.3s var(--transition-bezier);
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(44, 44, 44, 0.1);
+}
+
+.value-card .value-icon {
+  font-size: 2rem;
+  color: var(--primary-maroon);
+  margin-bottom: 1.2rem;
+  transition: transform 0.3s var(--transition-bezier);
+}
+
+.value-card:hover .value-icon {
+  transform: scale(1.2);
+}
+
+.value-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+}
+
+/* -------------------------------------------------------------
+   Team Section
+------------------------------------------------------------- */
+.team-section {
+  background-color: rgba(139, 168, 158, 0.08); /* Sage Green */
+  border-top: 1px solid rgba(139, 168, 158, 0.15);
+  border-bottom: 1px solid rgba(139, 168, 158, 0.15);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.team-member-card {
+  background-color: var(--white);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: 0 4px 15px var(--shadow-color);
+  text-align: center;
+  transition: all 0.4s var(--transition-bezier);
+}
+
+.team-member-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(44, 44, 44, 0.1);
+}
+
+.team-img-wrapper {
+  height: 280px;
+  overflow: hidden;
+  position: relative;
+  background-color: var(--cream-bg);
+}
+
+.team-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--transition-bezier);
+}
+
+.team-member-card:hover .team-img-wrapper img {
+  transform: scale(1.06);
+}
+
+.team-member-info {
+  padding: 1.5rem;
+}
+
+.team-member-info h3 {
+  font-size: 1.25rem;
+  color: var(--charcoal-dark);
+  margin-bottom: 0.2rem;
+}
+
+.team-member-info span {
+  font-family: var(--font-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--primary-maroon);
+  letter-spacing: 0.5px;
+}
+
+.team-member-info p {
+  font-size: 0.88rem;
+  margin-top: 0.8rem;
+  line-height: 1.5;
+}
+
+/* -------------------------------------------------------------
+   Why We Stand Apart (Comparison Table)
+------------------------------------------------------------- */
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 15px var(--shadow-color);
+  background-color: var(--white);
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  min-width: 600px;
+}
+
+.comparison-table th, .comparison-table td {
+  padding: 1.2rem 1.5rem;
+}
+
+.comparison-table th {
+  background-color: var(--charcoal-dark);
+  color: var(--white);
+  font-family: var(--font-accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.comparison-table th:nth-child(3) {
+  background-color: var(--primary-maroon);
+}
+
+.comparison-table tr {
+  border-bottom: 1px solid var(--light-gray);
+  transition: background-color 0.2s var(--transition-bezier);
+}
+
+.comparison-table tbody tr:hover {
+  background-color: rgba(245, 241, 232, 0.4);
+}
+
+.comparison-table td:nth-child(3) {
+  font-weight: 600;
+  color: var(--primary-maroon);
+  background-color: rgba(139, 58, 58, 0.02);
+}
+
+.comparison-table td i {
+  color: var(--gold-accent);
+  margin-right: 0.5rem;
+  font-size: 1rem;
+}
+
+/* -------------------------------------------------------------
+   Ambiance Gallery Grid
+------------------------------------------------------------- */
+.about-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  grid-auto-flow: dense;
+}
+
+.about-gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 10px var(--shadow-color);
+  aspect-ratio: 4 / 3;
+}
+
+.about-gallery-item.large {
+  grid-column: span 2;
+  grid-row: span 2;
+  aspect-ratio: auto;
+  height: 100%;
+}
+
+.about-gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--transition-bezier);
+}
+
+.about-gallery-item:hover img {
+  transform: scale(1.08);
+}
+
+@media (max-width: 768px) {
+  .about-gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .about-gallery-item.large {
+    grid-column: span 2;
+    grid-row: span 1;
+    aspect-ratio: 4/3;
+  }
+}

@@ -1,0 +1,446 @@
+/* -------------------------------------------------------------
+   KOLKATA SWAD - VISIT US PAGE STYLESHEET (visit.css)
+------------------------------------------------------------- */
+
+/* Page Hero Section */
+.visit-hero {
+  position: relative;
+  height: 70vh;
+  min-height: 400px;
+  background-image: linear-gradient(rgba(44, 44, 44, 0.4), rgba(44, 44, 44, 0.6)), url('../images/restaurant_ambiance.png');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--white);
+  padding-top: var(--header-height);
+}
+
+.visit-hero-content {
+  max-width: 800px;
+  padding: 0 1rem;
+}
+
+.visit-hero-content h2 {
+  font-size: 3.2rem;
+  margin-bottom: 1rem;
+  text-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  animation: slideUpReveal 0.8s var(--transition-bezier);
+}
+
+.visit-hero-content p {
+  color: rgba(245, 241, 232, 0.95);
+  font-size: 1.2rem;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  margin-bottom: 2rem;
+  animation: fadeIn 1s var(--transition-bezier) 0.2s forwards;
+}
+
+/* -------------------------------------------------------------
+   Location & Details Section (Map + Contact Info Card)
+------------------------------------------------------------- */
+.location-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 3rem;
+  align-items: stretch;
+}
+
+@media (max-width: 992px) {
+  .location-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
+
+/* Responsive Iframe Map Wrapper */
+.map-wrapper {
+  width: 100%;
+  height: 100%;
+  min-height: 450px;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: 0 4px 15px var(--shadow-color);
+  border: 1px solid var(--light-gray);
+}
+
+.map-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .map-wrapper {
+    min-height: 350px;
+  }
+}
+
+/* Stylized Contact Details Card */
+.contact-details-card {
+  background-color: var(--cream-bg);
+  border-radius: var(--border-radius);
+  border-left: 4px solid var(--gold-accent);
+  padding: 2.5rem;
+  box-shadow: 0 4px 15px var(--shadow-color);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.contact-details-card h3 {
+  font-size: 1.6rem;
+  color: var(--charcoal-dark);
+}
+
+.visit-info-group {
+  display: flex;
+  gap: 1.2rem;
+  align-items: flex-start;
+}
+
+.visit-info-group i {
+  font-size: 1.4rem;
+  color: var(--primary-maroon);
+  width: 25px;
+  text-align: center;
+  margin-top: 0.2rem;
+}
+
+.visit-info-text h4 {
+  font-family: var(--font-accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--medium-gray);
+  margin-bottom: 0.3rem;
+  letter-spacing: 0.5px;
+}
+
+.visit-info-text p {
+  color: var(--charcoal-dark);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.visit-info-text a:hover {
+  color: var(--primary-maroon);
+  text-decoration: underline;
+}
+
+/* Extra accessibility/facility badges */
+.facilities-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1rem;
+  border-top: 1px solid rgba(44, 44, 44, 0.1);
+  padding-top: 1.5rem;
+}
+
+.facility-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background-color: var(--white);
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  color: var(--charcoal-dark);
+  border: 1px solid var(--light-gray);
+  font-weight: 500;
+}
+
+.facility-badge i {
+  color: var(--primary-maroon);
+}
+
+/* -------------------------------------------------------------
+   Section 3: What to Expect (Experience Preview Cards)
+------------------------------------------------------------- */
+.experience-section {
+  background-color: var(--white);
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+@media (max-width: 992px) {
+  .experience-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 576px) {
+  .experience-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.experience-card {
+  background-color: var(--cream-bg);
+  border-radius: var(--border-radius);
+  padding: 2rem 1.5rem;
+  text-align: center;
+  box-shadow: 0 4px 12px var(--shadow-color);
+  transition: all 0.3s var(--transition-bezier);
+  border: 1px solid transparent;
+}
+
+.experience-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(44, 44, 44, 0.08);
+  border-color: rgba(212, 175, 55, 0.4);
+}
+
+.experience-icon {
+  font-size: 1.8rem;
+  color: var(--primary-maroon);
+  margin-bottom: 1rem;
+  display: inline-block;
+  transition: transform 0.3s var(--transition-bezier);
+}
+
+.experience-card:hover .experience-icon {
+  transform: scale(1.18);
+}
+
+.experience-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.6rem;
+}
+
+.experience-card p {
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+/* -------------------------------------------------------------
+   Section 4: FAQ Accordions
+------------------------------------------------------------- */
+.faq-section {
+  background-color: var(--cream-bg);
+  border-top: 1px solid rgba(139, 58, 58, 0.05);
+}
+
+.faq-container {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.faq-item {
+  background-color: var(--white);
+  border-radius: var(--border-radius);
+  box-shadow: 0 2px 8px var(--shadow-color);
+  overflow: hidden;
+  border: 1px solid rgba(139, 58, 58, 0.03);
+  transition: all 0.3s var(--transition-bezier);
+}
+
+.faq-question-btn {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 1.5rem;
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--charcoal-dark);
+}
+
+.faq-question-btn i {
+  color: var(--primary-maroon);
+  font-size: 0.95rem;
+  transition: transform 0.3s var(--transition-bezier);
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease-out, padding 0.35s ease-out;
+  padding: 0 1.5rem;
+}
+
+.faq-answer p {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--medium-gray);
+  padding-bottom: 1.2rem;
+}
+
+/* Expanded/Active state */
+.faq-item.active {
+  border-left: 3px solid var(--gold-accent);
+  box-shadow: 0 4px 15px rgba(44, 44, 44, 0.08);
+}
+
+.faq-item.active .faq-question-btn i {
+  transform: rotate(180deg);
+  color: var(--gold-accent);
+}
+
+.faq-item.active .faq-answer {
+  padding-top: 0;
+}
+
+/* -------------------------------------------------------------
+   Section 5: Call to Action Strip (At page bottom)
+------------------------------------------------------------- */
+.cta-strip {
+  background-color: var(--primary-maroon);
+  color: var(--white);
+  padding: 3rem 0;
+  text-align: center;
+  border-top: 4px solid var(--gold-accent);
+}
+
+.cta-strip-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.cta-strip-text {
+  text-align: left;
+}
+
+.cta-strip-text h3 {
+  font-size: 1.8rem;
+  color: var(--white);
+}
+
+.cta-strip-text p {
+  color: rgba(245, 241, 232, 0.85);
+  margin-top: 0.3rem;
+  font-size: 0.95rem;
+}
+
+.cta-strip-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+@media (max-width: 768px) {
+  .cta-strip-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .cta-strip-text {
+    text-align: center;
+  }
+  .cta-strip-buttons {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.8rem;
+  }
+  .cta-strip-buttons .btn {
+    width: 100%;
+  }
+}
+
+/* -------------------------------------------------------------
+   Contact / Catering Form Section
+------------------------------------------------------------- */
+.contact-form-section {
+  background-color: var(--white);
+}
+
+.contact-form-wrapper {
+  max-width: 700px;
+  margin: 0 auto;
+  background-color: var(--cream-bg);
+  border-radius: var(--border-radius);
+  padding: 3rem;
+  box-shadow: 0 4px 15px var(--shadow-color);
+  border-top: 4px solid var(--primary-maroon);
+}
+
+@media (max-width: 576px) {
+  .contact-form-wrapper {
+    padding: 2rem 1.5rem;
+  }
+}
+
+.form-group-animated {
+  position: relative;
+  margin-bottom: 1.8rem;
+}
+
+.form-group-animated label {
+  position: absolute;
+  left: 1rem;
+  top: 0.95rem;
+  color: var(--medium-gray);
+  font-size: 0.95rem;
+  transition: all 0.25s var(--transition-bezier);
+  pointer-events: none;
+  background-color: transparent;
+  padding: 0;
+}
+
+.form-group-animated input,
+.form-group-animated select,
+.form-group-animated textarea {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border: 1px solid rgba(44, 44, 44, 0.15);
+  border-radius: var(--border-radius);
+  background-color: var(--white);
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  color: var(--charcoal-dark);
+  transition: all 0.3s var(--transition-bezier);
+}
+
+.form-group-animated input:focus,
+.form-group-animated select:focus,
+.form-group-animated textarea:focus {
+  border-color: var(--gold-accent);
+  background-color: #FDFBF7; /* Shift to light cream */
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.1);
+}
+
+/* Floating Label Action */
+.form-group-animated label.floating {
+  top: -0.6rem;
+  left: 0.8rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--primary-maroon);
+  background-color: var(--cream-bg);
+  padding: 0 0.4rem;
+}
+
+.form-group-animated label.focused {
+  color: var(--gold-accent);
+}
+
+.form-success-message {
+  display: none;
+  background-color: rgba(46, 125, 50, 0.08);
+  color: #2e7d32;
+  border: 1px solid rgba(46, 125, 50, 0.3);
+  border-radius: var(--border-radius);
+  padding: 1rem;
+  font-size: 0.9rem;
+  margin-top: 1.5rem;
+  font-weight: 500;
+  text-align: center;
+  transition: opacity 0.3s var(--transition-bezier);
+}
+

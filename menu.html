@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Our Menu | Kolkata Swad | Authentic Bengali Fast Food & Cafe</title>
+  <meta name="description" content="Explore Kolkata Swad's authentic Bengali menu in Mira Road. Featuring Paneer & Chicken Kathi Rolls, Mutton Biryani, Chicken Kosha, Fish Kobiraji, and Masala Chai. No prices, order online!">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Our Menu | Kolkata Swad | Authentic Bengali Fast Food">
+  <meta property="og:description" content="Explore our rich variety of authentic rolls, curries, biryani, and beverages in Mira Road.">
+  <meta property="og:image" content="assets/images/hero_bengali_feast.png">
+  <meta property="og:url" content="https://www.kolkataswad.com/menu.html">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥘</text></svg>">
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/shared.css">
+  <link rel="stylesheet" href="assets/css/menu.css">
+</head>
+<body class="light-header">
+
+  <!-- Navigation Header -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo-link" id="nav-logo">
+        <h1>Kolkata Swad</h1>
+        <span>कोलकता स्वाद</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html" class="active">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="visit.html">Visit Us</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger Button (Mobile) -->
+      <button class="hamburger" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Side Drawer Navigation -->
+  <div class="mobile-nav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html" class="active">Menu</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="visit.html">Visit Us</a></li>
+    </ul>
+    <div class="mobile-nav-footer">
+      <p>Call Us: 099209 85148</p>
+      <div class="mobile-nav-socials">
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://wa.me/919920985148" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Menu Banner -->
+  <section class="menu-header">
+    <div class="menu-header-content">
+      <h2>Our Menu</h2>
+      <p>Handcrafted dishes inspired by Kolkata's culinary soul</p>
+    </div>
+  </section>
+
+  <!-- Sticky Search & Filter Bar -->
+  <section class="menu-controls">
+    <div class="container controls-container">
+      <!-- Search input -->
+      <div class="search-wrapper">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" class="menu-search-input" placeholder="Search delicious dishes..." aria-label="Search dishes">
+      </div>
+      
+      <!-- Filter Chips -->
+      <div class="filter-chips-wrapper">
+        <div class="filter-chips">
+          <button class="filter-chip active" data-filter="all">All Items</button>
+          <button class="filter-chip" data-filter="veg"><i class="fa-solid fa-leaf" style="color: #2e7d32; font-size: 0.7rem;"></i> Veg</button>
+          <button class="filter-chip" data-filter="non-veg"><i class="fa-solid fa-circle" style="color: var(--primary-maroon); font-size: 0.6rem;"></i> Non-Veg</button>
+          <button class="filter-chip" data-filter="roll">Rolls</button>
+          <button class="filter-chip" data-filter="rice">Rice</button>
+          <button class="filter-chip" data-filter="curry">Curry</button>
+          <button class="filter-chip" data-filter="fried">Fried & Appetizers</button>
+          <button class="filter-chip" data-filter="hot">Hot Drinks</button>
+          <button class="filter-chip" data-filter="cold">Cold Drinks</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION A: FOOD MENU -->
+  <section class="section-padding" id="food-menu-section" style="padding-bottom: 2rem;">
+    <div class="container">
+      
+      <!-- Vegetarian Section -->
+      <div class="menu-category-section" id="veg-menu">
+        <h2 class="menu-category-title"><i class="fa-solid fa-leaf" style="color: #2e7d32;"></i> Vegetarian Specialties</h2>
+        
+        <div class="menu-grid">
+          <!-- Item 1 -->
+          <div class="menu-card" data-tags="veg, roll" id="item-paneer-roll">
+            <div class="menu-card-img-wrapper">
+              <img src="assets/images/hero_bengali_feast.png" alt="Paneer Kathi Roll">
+            </div>
+            <div class="menu-card-details">
+              <div class="menu-card-header">
+                <h3>Paneer Kathi Roll</h3>
+                <button class="heart-btn" data-dish="Paneer Kathi Roll" aria-label="Add to favorites"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <p class="menu-card-description">Soft handmade parathas wrapped around richly marinated paneer cubes tossed with caramelized onions, pickles, and traditional green chutney.</p>
+              <div class="menu-card-footer">
+                <div class="menu-card-tags">
+                  <span class="veg-indicator"><span class="veg-dot"></span>Veg</span>
+                  <span class="menu-card-tag">Rolled</span>
+                </div>
+                <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Paneer%20Kathi%20Roll" target="_blank" rel="noopener" class="menu-card-cta">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="menu-card" data-tags="veg, roll" id="item-aloo-roll">
+            <div class="menu-card-img-wrapper">
+              <img src="assets/images/hero_bengali_feast.png" alt="Aloo Roll">
+            </div>
+            <div class="menu-card-details">
+              <div class="menu-card-header">
+                <h3>Aloo Roll</h3>
+                <button class="heart-btn" data-dish="Aloo Roll" aria-label="Add to favorites"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <p class="menu-card-description">Crispy golden-spiced aloo patties wrapped in thin flatbread with crisp fresh raw onions, green chilies, and tangy street-style sauces.</p>
+              <div class="menu-card-footer">
+                <div class="menu-card-tags">
+                  <span class="veg-indicator"><span class="veg-dot"></span>Veg</span>
+                  <span class="menu-card-tag">Rolled</span>
+                </div>
+                <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Aloo%20Roll" target="_blank" rel="noopener" class="menu-card-cta">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="menu-card" data-tags="veg, rice" id="item-veg-fried-rice">
+            <div class="menu-card-img-wrapper">
+              <img src="assets/images/hero_bengali_feast.png" alt="Vegetable Fried Rice">
+            </div>
+            <div class="menu-card-details">
+              <div class="menu-card-header">
+                <h3>Vegetable Fried Rice</h3>
+                <button class="heart-btn" data-dish="Vegetable Fried Rice" aria-label="Add to favorites"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <p class="menu-card-description">Fragrant premium basmati rice tossed on high flame with farm-fresh diced carrots, beans, peppers, light soy sauce, and a touch of aromatic spices.</p>
+              <div class="menu-card-footer">
+                <div class="menu-card-tags">
+                  <span class="veg-indicator"><span class="veg-dot"></span>Veg</span>
+                  <span class="menu-card-tag">Rice</span>
+                </div>
+                <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Vegetable%20Fried%20Rice" target="_blank" rel="noopener" class="menu-card-cta">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="menu-card" data-tags="veg, curry" id="item-paneer-kosha">
+            <div class="menu-card-img-wrapper">
+              <img src="assets/images/chicken_kosha.png" alt="Paneer Kosha">
+            </div>
+            <div class="menu-card-details">
+              <div class="menu-card-header">
+                <h3>Paneer Kosha</h3>
+                <button class="heart-btn" data-dish="Paneer Kosha" aria-label="Add to favorites"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <p class="menu-card-description">Soft cottage cheese cubes slow-cooked in a rich, dark tomato-yogurt gravy infused with ginger-garlic paste and roasted spices.</p>
+              <div class="menu-card-footer">
+                <div class="menu-card-tags">
+                  <span class="veg-indicator"><span class="veg-dot"></span>Veg</span>
+                  <span class="menu-card-tag">Curry</span>
+                </div>
+                <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Paneer%20Kosha" target="_blank" rel="noopener" class="menu-card-cta">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="menu-card" data-tags="veg, fried" id="item-chana-bhatura">
+            <div class="menu-card-img-wrapper">
+              <img src="assets/images/hero_bengali_feast.png" alt="Chana Bhatura">
+            </div>
+            <div class="menu-card-details">
+              <div class="menu-card-header">
+                <h3>Chana Bhatura</h3>
+                <button class="heart-btn" data-dish="Chana Bhatura" aria-label="Add to favorites"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <p class="menu-card-description">Two large fluffy, golden bhature served with robustly spiced Punjabi white chickpeas curry, salad, and signature pickles.</p>
+              <div class="menu-card-footer">
+                <div class="menu-card-tags">
+                  <span class="veg-indicator"><span class="veg-dot"></span>Veg</span>
+                  <span class="menu-card-tag">Bread</span>
+                </div>
+                <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Chana%20Bhatura" target="_blank" rel="noopener" class="menu-card-cta">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 6 -->
+          <div class="menu-card" data-tags="veg, fried" id="item-veg-momos">
+            <div class="menu-card-img-wrapper">
+              <img src="assets/images/hero_bengali_feast.png" alt="Mixed Vegetable Momos">
+            </div>
+            <div class="menu-card-details">
+              <div class="menu-card-header">
+                <h3>Mixed Vegetable Momos</h3>
+                <button class="heart-btn" data-dish="Mixed Vegetable Momos" aria-label="Add to favorites"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <p class="menu-card-description">Thin-wrapped dumplings stuffed with finely minced seasonal vegetables and roasted aromatics, steamed fresh. Served with spicy tomato-garlic chutney.</p>
+              <div class="menu-card-footer">
+                <div class="menu-card-tags">
+                  <span class="veg-indicator"><span class="veg-dot"></span>Veg</span>
+                  <span class="menu-card-tag">Steamed</span>
+                </div>
+                <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Mixed%20Vegetable%20Momos" target="_blank" rel="noopener" class="menu-card-cta">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 7 -->
+          <div class="menu-card" data-tags="veg, rice" id="item-veg-biryani">
+            <div class="menu-card-img-wrapper">
+              <img src="assets/images/mutton_biryani.png" alt="Vegetable Biryani">
+            </div>
+            <div class="menu-card-details">
+              <div class="menu-card-header">
+                <h3>Vegetable Biryani</h3>
+                <button class="heart-btn" data-dish="Vegetable Biryani" aria-label="Add to favorites"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <p class="menu-card-description">Layers of premium long-grain rice and seasonal vegetables, infused with saffron, kewra water, and spices, slow-cooked in dum style.</p>
+              <div class="menu-card-footer">
+                <div class="menu-card-tags">
+                  <span class="veg-indicator"><span class="veg-dot"></span>Veg</span>
+                  <span class="menu-card-tag">Rice</span>
+                </div>
+                <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Vegetable%20Biryani" target="_blank" rel="noopener" class="menu-card-cta">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 8 -->
+          <div class="menu-card" data-tags="veg, curry" id="item-spinach-paneer">
+            <div class="menu-card-img-wrapper">
+              <img src="assets/images/hero_bengali_feast.png" alt="Spinach Paneer Curry">
+            </div>
+            <div class="menu-card-details">
+              <div class="menu-card-header">
+                <h3>Spinach Paneer Curry</h3>
+                <button class="heart-btn" data-dish="Spinach Paneer Curry" aria-label="Add to favorites"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <p class="menu-card-description">Creamy, velvety spinach puree cooked with cubes of paneer, spiced mildly with garlic, ginger, and warm garam masala.</p>
+              <div class="menu-card-footer">
+                <div class="menu-card-tags">
+                  <span class="veg-indicator"><span class="veg-dot"></span>Veg</span>
+                  <span class="menu-card-tag">Curry</span>
+                </div>
+                <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Spinach%20Paneer%20Curry" target="_blank" rel="noopener" class="menu-card-cta">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Non-Vegetarian Section -->
+  <section class="section-padding" id="nonveg-menu-section" style="background-color: var(--white); padding-top: 2rem;">
+    <div class="container">
+      
+      <div class="menu-category-section" id="nonveg-menu">
+        <h2 class="menu-category-title"><i class="fa-solid fa-circle" style="color: var(--primary-maroon); font-size: 1.1rem;"></i> Non-Vegetarian Traditions</h2>
+        
+        <div class="menu-grid">
+          <!-- Item 1 -->
+          <div class="menu-card" data-tags="non-veg, roll" id="item-chicken-roll">
+            <div class="menu-card-img-wrapper">
+              <img src="assets/images/hero_bengali_feast.png" alt="Chicken Kathi Roll">
+            </div>
+            <div class="menu-card-details">
+              <div class="menu-card-header">
+                <h3>Chicken Kathi Roll</h3>
+                <button class="heart-btn" data-dish="Chicken Kathi Roll" aria-label="Add to favorites"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <p class="menu-card-description">Tender pieces of boneless chicken marinated in yogurt and tandoori spices, wrapped in crispy egg-coated parathas with chopped onions and lime.</p>
+              <div class="menu-card-footer">
+                <div class="menu-card-tags">
+                  <span class="non-veg-indicator"><span class="non-veg-dot"></span>Non-Veg</span>
+                  <span class="menu-card-tag">Rolled</span>
+                </div>
+                <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Chicken%20Kathi%20Roll" target="_blank" rel="noopener" class="menu-card-cta">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="menu-card" data-tags="non-veg, roll" id="item-egg-roll">
+            <div class="menu-card-img-wrapper">
+              <img src="assets/images/hero_bengali_feast.png" alt="Egg Roll">
+            </div>
+            <div class="menu-card-details">
+              <div class="menu-card-header">
+                <h3>Egg Roll</h3>
+                <button class="heart-btn" data-dish="Egg Roll" aria-label="Add to favorites"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <p class="menu-card-description">Handmade layered flatbread cooked with a cracked egg, rolled with raw sliced onions, cucumber, green chilies, and tangy street sauces.</p>
+              <div class="menu-card-footer">
+                <div class="menu-card-tags">
+                  <span class="non-veg-indicator"><span class="non-veg-dot"></span>Non-Veg</span>
+                  <span class="menu-card-tag">Rolled</span>
+                </div>
+                <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Egg%20Roll" target="_blank" rel="noopener" class="menu-card-cta">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3: Chicken Kosha -->
+          <div class="menu-card" data-tags="non-veg, curry" id="item-chicken-kosha">
+            <div class="menu-card-img-wrapper">
+              <img src="assets/images/chicken_kosha.png" alt="Chicken Kosha">
+              <span class="dish-badge" style="background-color: var(--primary-maroon); color: white;">SIGNATURE</span>
+            </div>
+            <div class="menu-card-details">
+              <div class="menu-card-header">
+                <h3>Chicken Kosha</h3>
+                <button class="heart-btn" data-dish="Chicken Kosha" aria-label="Add to favorites"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <p class="menu-card-description">Juicy chicken pieces slow-cooked in a traditional dark, thick gravy of caramelized onions, garlic, ginger, tomatoes, and freshly-ground spices.</p>
+              <div class="menu-card-footer">
+                <div class="menu-card-tags">
+                  <span class="non-veg-indicator"><span class="non-veg-dot"></span>Non-Veg</span>
+                  <span class="menu-card-tag">Curry</span>
+                </div>
+                <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Chicken%20Kosha" target="_blank" rel="noopener" class="menu-card-cta">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4: Mutton Biryani -->
+          <div class="menu-card" data-tags="non-veg, rice" id="item-mutton-biryani">
+            <div class="menu-card-img-wrapper">
+              <img src="assets/images/mutton_biryani.png" alt="Mutton Biryani">
+              <span class="dish-badge" style="background-color: var(--primary-maroon); color: white;">SIGNATURE</span>
+            </div>
+            <div class="menu-card-details">
+              <div class="menu-card-header">
+                <h3>Mutton Biryani</h3>
+                <button class="heart-btn" data-dish="Mutton Biryani" aria-label="Add to favorites"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <p class="menu-card-description">Fragrant premium basmati rice cooked dum-pukht with tender slow-cooked mutton, a golden-crisp roasted potato, and a hard-boiled egg in classic Kolkata spices.</p>
+              <div class="menu-card-footer">
+                <div class="menu-card-tags">
+                  <span class="non-veg-indicator"><span class="non-veg-dot"></span>Non-Veg</span>
+                  <span class="menu-card-tag">Rice</span>
+                </div>
+                <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Mutton%20Biryani" target="_blank" rel="noopener" class="menu-card-cta">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 5: Fish Kobiraji -->
+          <div class="menu-card" data-tags="non-veg, fried" id="item-fish-kobiraji">
+            <div class="menu-card-img-wrapper">
+              <img src="assets/images/fish_fry.png" alt="Fish Kobiraji">
+              <span class="dish-badge" style="background-color: var(--primary-maroon); color: white;">SIGNATURE</span>
+            </div>
+            <div class="menu-card-details">
+              <div class="menu-card-header">
+                <h3>Fish Kobiraji</h3>
+                <button class="heart-btn" data-dish="Fish Kobiraji" aria-label="Add to favorites"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <p class="menu-card-description">A legendary Kolkata cabin style fish cutlet wrapped in a delicate, crispy egg-drop lace web. Incredibly textured and flavorful.</p>
+              <div class="menu-card-footer">
+                <div class="menu-card-tags">
+                  <span class="non-veg-indicator"><span class="non-veg-dot"></span>Non-Veg</span>
+                  <span class="menu-card-tag">Fried</span>
+                </div>
+                <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Fish%20Kobiraji" target="_blank" rel="noopener" class="menu-card-cta">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 6 -->
+          <div class="menu-card" data-tags="non-veg, rice" id="item-chicken-biryani">
+            <div class="menu-card-img-wrapper">
+              <img src="assets/images/mutton_biryani.png" alt="Chicken Biryani">
+            </div>
+            <div class="menu-card-details">
+              <div class="menu-card-header">
+                <h3>Chicken Biryani</h3>
+                <button class="heart-btn" data-dish="Chicken Biryani" aria-label="Add to favorites"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <p class="menu-card-description">Aromatic basmati rice layered with juicy pieces of chicken, a soft golden potato, and a hard-boiled egg, slow-steamed under clay seal.</p>
+              <div class="menu-card-footer">
+                <div class="menu-card-tags">
+                  <span class="non-veg-indicator"><span class="non-veg-dot"></span>Non-Veg</span>
+                  <span class="menu-card-tag">Rice</span>
+                </div>
+                <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Chicken%20Biryani" target="_blank" rel="noopener" class="menu-card-cta">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 7 -->
+          <div class="menu-card" data-tags="non-veg, fried" id="item-fish-fry">
+            <div class="menu-card-img-wrapper">
+              <img src="assets/images/fish_fry.png" alt="Fish Fry">
+            </div>
+            <div class="menu-card-details">
+              <div class="menu-card-header">
+                <h3>Fish Fry (Bhetki)</h3>
+                <button class="heart-btn" data-dish="Fish Fry" aria-label="Add to favorites"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <p class="menu-card-description">Fresh bhetki fish fillet marinated in fresh coriander-mint, green chilies, coated with crumb breading and fried. Served with spicy kasundi mustard.</p>
+              <div class="menu-card-footer">
+                <div class="menu-card-tags">
+                  <span class="non-veg-indicator"><span class="non-veg-dot"></span>Non-Veg</span>
+                  <span class="menu-card-tag">Fried</span>
+                </div>
+                <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Fish%20Fry" target="_blank" rel="noopener" class="menu-card-cta">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 8 -->
+          <div class="menu-card" data-tags="non-veg, curry" id="item-prawn-curry">
+            <div class="menu-card-img-wrapper">
+              <img src="assets/images/hero_bengali_feast.png" alt="Chingri Malai Curry">
+            </div>
+            <div class="menu-card-details">
+              <div class="menu-card-header">
+                <h3>Chingri Malai Curry</h3>
+                <button class="heart-btn" data-dish="Chingri Malai Curry" aria-label="Add to favorites"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <p class="menu-card-description">Fresh tiger prawns simmered in a creamy coconut milk gravy seasoned with whole cardamom, cinnamon, and ginger juice.</p>
+              <div class="menu-card-footer">
+                <div class="menu-card-tags">
+                  <span class="non-veg-indicator"><span class="non-veg-dot"></span>Non-Veg</span>
+                  <span class="menu-card-tag">Curry</span>
+                </div>
+                <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Chingri%20Malai%20Curry" target="_blank" rel="noopener" class="menu-card-cta">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 9 -->
+          <div class="menu-card" data-tags="non-veg, curry" id="item-mutton-kosha">
+            <div class="menu-card-img-wrapper">
+              <img src="assets/images/hero_bengali_feast.png" alt="Mutton Kosha">
+            </div>
+            <div class="menu-card-details">
+              <div class="menu-card-header">
+                <h3>Mutton Kosha</h3>
+                <button class="heart-btn" data-dish="Mutton Kosha" aria-label="Add to favorites"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <p class="menu-card-description">Slow-cooked rich mutton in a thick caramelized onion, tomato, and yogurt-based gravy with traditional spice blend.</p>
+              <div class="menu-card-footer">
+                <div class="menu-card-tags">
+                  <span class="non-veg-indicator"><span class="non-veg-dot"></span>Non-Veg</span>
+                  <span class="menu-card-tag">Curry</span>
+                </div>
+                <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Mutton%20Kosha" target="_blank" rel="noopener" class="menu-card-cta">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 10 -->
+          <div class="menu-card" data-tags="non-veg, rice" id="item-egg-fried-rice">
+            <div class="menu-card-img-wrapper">
+              <img src="assets/images/hero_bengali_feast.png" alt="Egg Fried Rice">
+            </div>
+            <div class="menu-card-details">
+              <div class="menu-card-header">
+                <h3>Egg Fried Rice</h3>
+                <button class="heart-btn" data-dish="Egg Fried Rice" aria-label="Add to favorites"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <p class="menu-card-description">Fluffy basmati rice stir-fried in a wok with scrambled eggs, light soy sauce, green peas, spring onions, and white pepper.</p>
+              <div class="menu-card-footer">
+                <div class="menu-card-tags">
+                  <span class="non-veg-indicator"><span class="non-veg-dot"></span>Non-Veg</span>
+                  <span class="menu-card-tag">Rice</span>
+                </div>
+                <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Egg%20Fried%20Rice" target="_blank" rel="noopener" class="menu-card-cta">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- SECTION B: BEVERAGES (Sage Green Theme) -->
+  <section class="beverages-section section-padding" id="beverages-menu-section">
+    <div class="container">
+      
+      <div class="menu-category-section" id="beverages-menu">
+        <h2 class="menu-category-title"><i class="fa-solid fa-mug-hot"></i> Refreshing Beverages</h2>
+        
+        <div class="beverages-grid">
+          <!-- Drink 1 -->
+          <div class="beverage-card" data-tags="veg, hot" id="drink-masala-chai">
+            <div class="beverage-icon-container">
+              <i class="fa-solid fa-mug-hot"></i>
+            </div>
+            <h3>Masala Chai</h3>
+            <p>Traditional black tea brewed strong with milk, crushed fresh ginger, green cardamom pods, cloves, and cinnamon. Served hot.</p>
+            <div class="beverage-footer">
+              <span class="badge-traditional">Hot Drink</span>
+              <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Masala%20Chai" target="_blank" rel="noopener" class="btn btn-secondary btn-icon-right" style="padding: 0.4rem 1rem; min-height: auto;">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <!-- Drink 2 -->
+          <div class="beverage-card" data-tags="veg, hot" id="drink-coffee">
+            <div class="beverage-icon-container">
+              <i class="fa-solid fa-coffee"></i>
+            </div>
+            <h3>Filter Coffee</h3>
+            <p>South Indian style coffee prepared with a dark roasted blend of arabica beans and chicory, poured frothy with hot milk.</p>
+            <div class="beverage-footer">
+              <span class="badge-traditional">Hot Drink</span>
+              <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Filter%20Coffee" target="_blank" rel="noopener" class="btn btn-secondary btn-icon-right" style="padding: 0.4rem 1rem; min-height: auto;">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <!-- Drink 3 -->
+          <div class="beverage-card" data-tags="veg, cold" id="drink-lassi">
+            <div class="beverage-icon-container">
+              <i class="fa-solid fa-glass-water"></i>
+            </div>
+            <h3>Lassi (Sweet / Salted)</h3>
+            <p>A classic cooling and thick beverage made from fresh churned yogurt, seasoned with sugar & rosewater or roasted cumin & black salt.</p>
+            <div class="beverage-footer">
+              <span class="badge-traditional">Cold Drink</span>
+              <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Lassi" target="_blank" rel="noopener" class="btn btn-secondary btn-icon-right" style="padding: 0.4rem 1rem; min-height: auto;">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <!-- Drink 4 -->
+          <div class="beverage-card" data-tags="veg, cold" id="drink-mango-lassi">
+            <div class="beverage-icon-container">
+              <i class="fa-solid fa-sun"></i>
+            </div>
+            <h3>Mango Lassi (Seasonal)</h3>
+            <p>Sweet Alphonso mango pulp blended smooth with rich creamy yogurt, a hint of green cardamom, topped with saffron strands.</p>
+            <div class="beverage-footer">
+              <span class="badge-traditional">Seasonal</span>
+              <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Mango%20Lassi" target="_blank" rel="noopener" class="btn btn-secondary btn-icon-right" style="padding: 0.4rem 1rem; min-height: auto;">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <!-- Drink 5 -->
+          <div class="beverage-card" data-tags="veg, cold" id="drink-lemon-mint">
+            <div class="beverage-icon-container">
+              <i class="fa-solid fa-lemon"></i>
+            </div>
+            <h3>Lemon Mint Water</h3>
+            <p>Refreshing chilled fresh lime water muddled with green mint leaves, rock salt, sugar, and a hint of chaat masala.</p>
+            <div class="beverage-footer">
+              <span class="badge-traditional">Cold Drink</span>
+              <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Lemon%20Mint%20Water" target="_blank" rel="noopener" class="btn btn-secondary btn-icon-right" style="padding: 0.4rem 1rem; min-height: auto;">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <!-- Drink 6 -->
+          <div class="beverage-card" data-tags="veg, cold" id="drink-iced-tea">
+            <div class="beverage-icon-container">
+              <i class="fa-solid fa-glass-water-droplet"></i>
+            </div>
+            <h3>Iced Tea</h3>
+            <p>Chilled brewed black tea infused with fresh lemon juice, mint leaves, and lightly sweetened with organic honey. Served over ice.</p>
+            <div class="beverage-footer">
+              <span class="badge-traditional">Cold Drink</span>
+              <a href="https://wa.me/919920985148?text=I'd%20like%20to%20order%20Iced%20Tea" target="_blank" rel="noopener" class="btn btn-secondary btn-icon-right" style="padding: 0.4rem 1rem; min-height: auto;">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: About -->
+        <div class="footer-col">
+          <h3 style="font-family: var(--font-serif); font-size: 1.5rem; color: var(--white); border: none; padding-bottom: 0;">Kolkata Swad</h3>
+          <p style="margin-top: 1rem;">Bringing the culinary soul of Kolkata street food and authentic home-cooked delicacies directly to Mira Road, Mumbai with warmth and pride.</p>
+          <div class="footer-socials">
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://wa.me/919920985148" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2: Navigation Links -->
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Explore Menu</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="visit.html">Find Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Quick Contact -->
+        <div class="footer-col">
+          <h3>Reach Us</h3>
+          <ul class="footer-contact-list">
+            <li><i class="fa-solid fa-phone"></i> 099209 85148</li>
+            <li><i class="fa-solid fa-location-dot"></i> Mira Road East, Mumbai 401107</li>
+            <li><i class="fa-solid fa-clock"></i> 12:00 PM - 11:30 PM</li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Newsletter -->
+        <div class="footer-col">
+          <h3>Offers & Updates</h3>
+          <p>Subscribe to our newsletter for exclusive recipes, festive discounts, and events.</p>
+          <form class="newsletter-form">
+            <div class="newsletter-form-row">
+              <input type="email" placeholder="Your Email Address" required aria-label="Email Address">
+              <button type="submit">Join</button>
+            </div>
+          </form>
+          <span class="newsletter-success"></span>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Kolkata Swad. All Rights Reserved. Designed with love.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Files -->
+  <script src="assets/js/shared.js"></script>
+  <script src="assets/js/menu.js"></script>
+</body>
+</html>
